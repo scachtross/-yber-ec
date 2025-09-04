@@ -1,0 +1,9 @@
+# A program that computes the sum of square  of the numbers from 1 to n
+
+# The program has three section 
+
+# first section is basic programming made possible using a for loop
+
+# second section ,I used the knowledge of list comprehesion to achieve the task
+
+# lastly is an easier hack to achieve the same purpose
